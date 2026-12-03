@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Bitte zitieren Sie diesen Datensatz wie unten angegeben. Die Daten stehen nicht einheitlich unter einer Lizenz: Die Tageszahlen der Geburten (Spalte lebendgeborene, geburten_min und geburten_max sowie daraus gebildete Werte, soweit sie die Tageszahlen wiedergeben) stammen vom Statistischen Bundesamt (Destatis), Statistischer Bericht Geburten 2025, Tabelle 12612-20, Vervielfältigung und Verbreitung mit Quellenangabe gestattet. Alles Übrige steht unter CC BY 4.0. Siehe LICENSE."
+type: dataset
+title: "Daten von Sternzeichenrechner.de: Geburten pro Tag in Deutschland 2014 bis 2025 und astronomische Tabellen"
+authors:
+  - name: "Sternzeichenrechner.de"
+    website: "https://sternzeichenrechner.de"
+    email: "support@sternzeichenrechner.de"
+version: "1.0"
+date-released: 2026-12-03
+url: "https://sternzeichenrechner.de/daten"
+repository-code: "https://github.com/sternzeichenrechner/daten"
+# doi: TBD  (nach der Zenodo-Veröffentlichung eintragen; die DOI deckt nur die vier Geburten-Dateien ab)
+keywords:
+  - Geburten
+  - Deutschland
+  - Destatis
+  - Mondphase
+  - births
+  - Germany
+references:
+  - type: report
+    title: "Statistischer Bericht - Geburten 2025"
+    authors:
+      - name: "Statistisches Bundesamt (Destatis)"
+    year: 2026
+    url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Geburten/Publikationen/Downloads-Geburten/statistischer-bericht-geburten-5126104257005.html"
