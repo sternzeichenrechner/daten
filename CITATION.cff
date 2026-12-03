@@ -10,11 +10,13 @@ version: "1.0"
 date-released: 2026-12-03
 url: "https://sternzeichenrechner.de/daten"
 repository-code: "https://github.com/sternzeichenrechner/daten"
-doi: "10.5281/zenodo.24781070"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24781070"
     description: "Zenodo-Record mit den vier Geburten-Dateien"
+  - type: url
+    value: "https://www.kaggle.com/datasets/sternzeichenrechner/daily-births-in-germany-2014-2025-destatis"
+    description: "Kaggle, dieselben vier Geburten-Dateien"
 keywords:
   - Geburten
   - Deutschland
