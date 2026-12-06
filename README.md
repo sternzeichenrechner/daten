@@ -31,7 +31,7 @@ Ergebnis zum Vollmond: An den 146 Vollmondtagen ohne Feiertag lag das mittlere V
 - `vollmond_zeit_berlin`: Zeitpunkt des Vollmonds in deutscher Zeit mit Angabe MEZ oder MESZ, leer an Tagen ohne Vollmond.
 - `neumond`: 1, wenn ein Neumond nach deutscher Zeit in diesen Kalendertag fällt, sonst 0.
 - `mondalter_tage`: Winkelabstand Mond minus Sonne zur Mitte des Kalendertags nach deutscher Zeit, in der Regel 12:00 Uhr MEZ bzw. MESZ (keine wahre oder mittlere Ortszeit), umgerechnet in Tage eines mittleren synodischen Monats von 29,530589 Tagen; 0 = Neumond, rund 14,77 = Vollmond.
-- `mondphase`: Einer von acht gleich langen Abschnitten des Mondumlaufs (je 3,69 Tage), Abschnitt Vollmond zentriert auf 14,77 Tage.
+- `mondphase`: Einer von acht gleich langen Abschnitten des Mondumlaufs (jeweils 3,69 Tage), Abschnitt Vollmond zentriert auf 14,77 Tage.
 - `erwartet_gleicher_wochentag`: Erwartungswert: Median der Geburten an denselben Wochentagen 1, 2 und 3 Wochen davor und danach, ohne Feiertage als Vergleichstage; leer, wenn weniger als vier Vergleichstage vorliegen (19 Tage).
 - `verhaeltnis`: lebendgeborene geteilt durch erwartet_gleicher_wochentag, vier Nachkommastellen.
 - `feiertag`: Name des Feiertags, sonst leer. Erfasst sind die neun bundesweiten Feiertage, Heiligabend, Silvester und der Reformationstag 2017, zusammen 133 Tage.
@@ -40,7 +40,7 @@ Ergebnis zum Vollmond: An den 146 Vollmondtagen ohne Feiertag lag das mittlere V
 - `datum`: Kalendertag im Format JJJJ-MM-TT.
 - `wochentag`: Wochentag auf Deutsch.
 - `lebendgeborene`: Lebendgeborene laut Destatis, Tabelle 12612-20, unverändert.
-- `anteil_widder ... anteil_fische`: Zwölf Spalten: Anteil des Kalendertags nach deutscher Zeit, an dem die Sonne im jeweiligen Zeichen stand, vier Nachkommastellen. Je Zeile ergeben sie 1; an 144 Tagen mit Zeichenwechsel teilen sich zwei Zeichen den Tag.
+- `anteil_widder ... anteil_fische`: Zwölf Spalten: Anteil des Kalendertags nach deutscher Zeit, an dem die Sonne im jeweiligen Zeichen stand, vier Nachkommastellen. Pro Zeile ergeben sie 1; an 144 Tagen mit Zeichenwechsel teilen sich zwei Zeichen den Tag.
 
 ### sternzeichen-verteilung-deutschland.csv
 - `sternzeichen`: Sonnenzeichen (tropischer Tierkreis), Kalenderkonvention.
@@ -50,7 +50,7 @@ Ergebnis zum Vollmond: An den 146 Vollmondtagen ohne Feiertag lag das mittlere V
 - `geburten_pro_tag`: lebendgeborene geteilt durch tage_2014_2025.
 - `abweichung_vom_tagesmittel_prozent`: Abweichung von geburten_pro_tag vom Mittel aller Tage (2.036,7) in Prozent.
 
-Die Werte sind aus den ungerundeten Tagesanteilen berechnet; wer sie aus den vierstelligen Anteilen der Tagesdatei nachrechnet, kann je Zeichen um eine Geburt abweichen. Wegen der Rundung je Zeichen ergibt die Spalte lebendgeborene 8.926.945, eine Geburt weniger als die Summe der Tageswerte. Erläuterung: [Verteilung der Sonnenzeichen in Deutschland](https://sternzeichenrechner.de/daten/sternzeichen-verteilung-deutschland).
+Die Werte sind aus den ungerundeten Tagesanteilen berechnet; wer sie aus den vierstelligen Anteilen der Tagesdatei nachrechnet, kann pro Zeichen um eine Geburt abweichen. Wegen der Rundung pro Zeichen ergibt die Spalte lebendgeborene 8.926.945, eine Geburt weniger als die Summe der Tageswerte. Erläuterung: [Verteilung der Sonnenzeichen in Deutschland](https://sternzeichenrechner.de/daten/sternzeichen-verteilung-deutschland).
 
 ### geburtstage-deutschland.csv
 - `monat, tag, datum`: Kalendertag als Monat, Tag und Text TT.MM. (366 Zeilen einschließlich 29.02.).
@@ -74,7 +74,7 @@ Erläuterung: [Geburtstage in Deutschland](https://sternzeichenrechner.de/daten/
 | [sonnenfinsternis-2027.csv](sonnenfinsternis-2027.csv) | Partielle Sonnenfinsternis am 2. August 2027 in 60 Städten: Zeiten, Bedeckung, Sonnenhöhe. | 60 |
 | [merkur-ruecklaeufig-2020-2030.csv](merkur-ruecklaeufig-2020-2030.csv) | Stationen des Merkur 2020 bis 2030 mit Schattenphasen, UTC und deutsche Zeit. | 35 |
 | [mars-ruecklaeufig-2020-2030.csv](mars-ruecklaeufig-2020-2030.csv) | Stationen des Mars 2020 bis 2030 mit Schattenphasen, UTC und deutsche Zeit. | 5 |
-| [validierung-3000.csv](validierung-3000.csv) | 3.000 Testfälle (Datum, Uhrzeit, Ort), je Punkt die Länge nach der Rechnung von Sternzeichenrechner.de und nach der Swiss Ephemeris und die Abweichung in Bogensekunden. | 43.488 |
+| [validierung-3000.csv](validierung-3000.csv) | 3.000 Testfälle (Datum, Uhrzeit, Ort), pro Punkt die Länge nach der Rechnung von Sternzeichenrechner.de und nach der Swiss Ephemeris und die Abweichung in Bogensekunden. | 43.488 |
 
 Positionen von Sonne, Mond und Planeten: Astronomy Engine 2.1.19 (MIT-Lizenz). Zeitumrechnung: IANA-Zeitzonendatenbank 2026f mit historischem Teil, für die westlichen Besatzungszonen im Sommer 1945 ohne die in Berlin geltende doppelte Sommerzeit. Koordinaten der Städte in aszendent-dauer.csv und sonnenfinsternis-2027.csv: GeoNames (CC BY 4.0).
 
